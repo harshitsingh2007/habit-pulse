@@ -1,4 +1,7 @@
 # Changelog
 
+## 0.2.0 — 2026-01-05
+- Added ISO date utilities and schema validation suite.
+
 ## 0.1.0 — 2026-01-02
 - Initial project layout, configuration, and license.
