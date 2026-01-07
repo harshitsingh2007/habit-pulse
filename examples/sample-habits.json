@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "nextId": 2,
+  "habits": [
+    { "id": 1, "name": "Morning Algorithms", "category": "coding", "checkins": ["2026-01-01"] }
+  ]
+}
