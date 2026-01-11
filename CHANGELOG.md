@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0 — 2026-01-11
+- Added calendar heatmap builder, reminder planner, and milestone badges.
+
 ## 0.2.0 — 2026-01-05
 - Added ISO date utilities and schema validation suite.
 
