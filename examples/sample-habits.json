@@ -1,7 +1,8 @@
 {
   "version": 1,
-  "nextId": 2,
+  "nextId": 3,
   "habits": [
-    { "id": 1, "name": "Morning Algorithms", "category": "coding", "checkins": ["2026-01-01"] }
+    { "id": 1, "name": "Morning Algorithms", "category": "coding", "checkins": ["2026-01-01", "2026-01-02", "2026-01-03"] },
+    { "id": 2, "name": "System Design Reading", "category": "learning", "checkins": ["2026-01-02", "2026-01-05"] }
   ]
 }
