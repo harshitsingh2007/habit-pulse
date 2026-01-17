@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.0 — 2026-01-17
+- Added atomic JSON persistence, HabitService, and REST API routes.
+
 ## 0.3.0 — 2026-01-11
 - Added calendar heatmap builder, reminder planner, and milestone badges.
 
