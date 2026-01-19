@@ -1,3 +1,7 @@
 # HabitPulse
 
-Zero-dependency habit tracking engine and CLI built in Node.js.
+Zero-dependency daily habit tracking CLI and HTTP API built in Node.js.
+
+## Features
+- Current & longest streak calculator
+- JSON store + CSV export
