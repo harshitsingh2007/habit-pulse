@@ -1,5 +1,7 @@
 # HabitPulse API Reference
 
-- \GET /api/health\ — Service readiness check.
-- \GET /api/habits\ — List active habits.
-- \POST /api/habits\ — Create a new habit.
+- \GET /api/health\ — Returns service readiness status.
+- \GET /api/habits\ — Lists active habits (\?archived=true\, \?category=\).
+- \POST /api/habits\ — Creates a habit.
+- \POST /api/habits/:id/checkins\ — Records check-in date.
+- \PATCH /api/habits/:id/toggle\ — Toggles completion state.
