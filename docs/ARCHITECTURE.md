@@ -1,4 +1,6 @@
 # HabitPulse Architecture
 
-1. \src/config/\: Runtime defaults and category definitions.
-2. \src/utils/\: Date utilities and input helpers.
+1. \src/config/\: Defaults and categories.
+2. \src/utils/\: Date utilities, validators, exporters.
+3. \src/engine/\: Streaks, heatmaps, reminders, badges.
+4. \src/storage/\ & \src/services/\: JSON persistence and domain layer.
