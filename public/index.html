@@ -1,5 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head><meta charset="UTF-8" /><title>HabitPulse</title></head>
-  <body><header><h1>HabitPulse</h1></header><main></main></body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>HabitPulse — Daily Streak Tracker</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div>
+          <h1>HabitPulse</h1>
+          <p class="subtitle">Track daily routines, streak consistency, and weekly cadence.</p>
+        </div>
+        <a class="btn-secondary" href="/api/export.csv">Export CSV</a>
+      </div>
+    </header>
+
+    <main class="container stack">
+      <section class="card" aria-labelledby="add-habit-heading">
+        <h2 id="add-habit-heading">Add a Habit</h2>
+        <form id="habit-form" action="/api/habits" method="POST" aria-labelledby="add-habit-heading" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="habit-name">Habit Name <span aria-hidden="true">*</span></label>
+              <span id="habit-name-hint" class="hint">At least 2 characters (e.g., System Design).</span>
+              <input
+                type="text"
+                id="habit-name"
+                name="name"
+                required
+                minlength="2"
+                autocomplete="off"
+                aria-describedby="habit-name-hint"
+                data-error="habit-name-error"
+              />
+              <p id="habit-name-error" class="error-msg" hidden>
+                <span role="img" aria-label="Error">!</span> Please enter at least 2 characters for the habit name.
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="habit-category">Category</label>
+              <select id="habit-category" name="category">
+                <option value="coding">Coding</option>
+                <option value="learning">Learning</option>
+                <option value="health">Health</option>
+                <option value="general">General</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="habit-cadence">Cadence</label>
+              <select id="habit-cadence" name="cadence">
+                <option value="daily">Daily</option>
+                <option value="weekdays">Weekdays only</option>
+                <option value="weekends">Weekends only</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary">Save Habit</button>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="tracker-heading">
+        <div class="toolbar">
+          <h2 id="tracker-heading">Active Habits</h2>
+          <search>
+            <form id="filter-form" action="/api/habits" method="GET">
+              <label for="filter-category" class="sr-only">Filter by category</label>
+              <select id="filter-category" name="category">
+                <option value="">All Categories</option>
+                <option value="coding">Coding</option>
+                <option value="learning">Learning</option>
+                <option value="health">Health</option>
+                <option value="general">General</option>
+              </select>
+            </form>
+          </search>
+        </div>
+
+        <p id="live-status" role="status" class="status-line"></p>
+
+        <div tabindex="0" role="region" aria-labelledby="habit-table-caption" class="table-wrapper">
+          <table>
+            <caption id="habit-table-caption" class="sr-only">Tracked habits and streak metrics</caption>
+            <thead>
+              <tr>
+                <th scope="col">Habit</th>
+                <th scope="col">Category</th>
+                <th scope="col">Cadence</th>
+                <th scope="col">Current Streak</th>
+                <th scope="col">Best Streak</th>
+                <th scope="col">Today</th>
+              </tr>
+            </thead>
+            <tbody id="habit-rows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
 </html>
