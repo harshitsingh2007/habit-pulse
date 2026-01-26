@@ -1,8 +1,33 @@
 {
   "version": 1,
-  "nextId": 3,
+  "nextId": 4,
   "habits": [
-    { "id": 1, "name": "Morning Algorithms", "category": "coding", "checkins": ["2026-01-01", "2026-01-02", "2026-01-03"] },
-    { "id": 2, "name": "System Design Reading", "category": "learning", "checkins": ["2026-01-02", "2026-01-05"] }
+    {
+      "id": 1,
+      "name": "Morning Algorithms",
+      "category": "coding",
+      "cadence": "daily",
+      "targetPerWeek": 6,
+      "archived": false,
+      "checkins": ["2026-01-01", "2026-01-02", "2026-01-03", "2026-01-04", "2026-01-05"]
+    },
+    {
+      "id": 2,
+      "name": "System Design Reading",
+      "category": "learning",
+      "cadence": "weekdays",
+      "targetPerWeek": 5,
+      "archived": false,
+      "checkins": ["2026-01-02", "2026-01-05", "2026-01-06"]
+    },
+    {
+      "id": 3,
+      "name": "Evening Walk",
+      "category": "health",
+      "cadence": "daily",
+      "targetPerWeek": 5,
+      "archived": false,
+      "checkins": ["2026-01-01", "2026-01-03", "2026-01-05"]
+    }
   ]
 }
