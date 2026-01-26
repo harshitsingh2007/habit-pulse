@@ -1,7 +1,21 @@
 {
   "name": "habit-pulse",
-  "version": "0.2.0",
+  "version": "1.0.0",
+  "description": "Daily habit tracking CLI, HTTP API server, and streak analytics dashboard",
   "type": "module",
-  "scripts": { "start": "node src/server.js", "test": "node --test tests/*.test.js" },
+  "bin": {
+    "habit-pulse": "./bin/habit.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/server.js bin/habit.js public/app.js"
+  },
+  "keywords": [
+    "habits",
+    "streak-tracker",
+    "cli",
+    "nodejs"
+  ],
   "license": "MIT"
 }
