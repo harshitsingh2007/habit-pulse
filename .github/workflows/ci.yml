@@ -3,6 +3,8 @@ name: HabitPulse CI
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
 
 jobs:
   verify:
@@ -14,3 +16,5 @@ jobs:
           node-version: 20
       - name: Syntax check
         run: npm run check
+      - name: Run unit and HTTP tests
+        run: npm test
