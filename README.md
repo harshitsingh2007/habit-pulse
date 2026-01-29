@@ -5,4 +5,5 @@ Zero-dependency daily habit tracking CLI, HTTP API server, and accessible web da
 ## Features
 
 - **Streak Engine**: Computes current streaks (including yesterday grace checks), longest historical streaks, completion percentages, and weekly heatmap summaries.
-- **CLI & Web UI**: Manage habits from the terminal or browser dashboard.
+- **CLI & Web UI**: Manage habits from the terminal (\habit-pulse add\, \check\, \list\, \stats\, \export\) or browser dashboard (\http://localhost:4100\).
+- **CSV Export**: Download sanitized CSV activity reports via \/api/export.csv\ or CLI stdout.
