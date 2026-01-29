@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.0 — 2026-01-29
+- Added browser dashboard, CLI integration tests, and CI checks.
+
 ## 0.4.0 — 2026-01-17
 - Added atomic JSON persistence, HabitService, and REST API routes.
 
