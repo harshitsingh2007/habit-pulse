@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.0 — 2026-01-31
+- Stabilized REST endpoints, CLI flags, CSV/Markdown exporters, and browser dashboard.
+
 ## 0.5.0 — 2026-01-29
 - Added browser dashboard, CLI integration tests, and CI checks.
 
