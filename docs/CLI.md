@@ -7,3 +7,5 @@ Run CLI commands via `node bin/habit.js <command>` or after linking `npm link`:
 - `habit-pulse list [--all]`
 - `habit-pulse stats [--date 2026-01-15]`
 - `habit-pulse export`
+
+Set \HABIT_STORE_PATH\ to isolate local test or backup data files.
